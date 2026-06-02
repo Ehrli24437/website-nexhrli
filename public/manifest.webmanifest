@@ -1,0 +1,31 @@
+{
+  "name": "EliteTrades",
+  "short_name": "EliteTrades",
+  "description": "Premium trading analytics, journaling, and P&L calendar platform.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#030610",
+  "theme_color": "#030610",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "P&L Calendar",
+      "short_name": "Calendar",
+      "url": "/?view=calendar"
+    },
+    {
+      "name": "Trade Journal",
+      "short_name": "Journal",
+      "url": "/?view=journal"
+    }
+  ]
+}
